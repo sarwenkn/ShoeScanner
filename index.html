@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shoe Inventory Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="brand-area">
+        <img src="logo.png" alt="Brand logo" class="brand-logo" onerror="this.style.display='none'" />
+        <div class="brand-text-block">
+          <div class="eyebrow">Shoe Inventory Finder</div>
+          <h1>Find catalog matches from a quick snap</h1>
+          <p class="subtitle">Built for mobile and desktop. Upload or take a photo to see your top 5 matches instantly.</p>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <div class="pill">Supports JPG, PNG, HEIC</div>
+        <div class="pill">Best with centered single shoe</div>
+        <div class="pill">Mobile: tap “Take photo”</div>
+      </div>
+    </header>
+
+    <section class="panel upload-panel">
+      <div class="controls">
+        <input type="file" id="imageInput" accept="image/*" class="visually-hidden" />
+        <input type="file" id="cameraInput" accept="image/*" capture="environment" class="visually-hidden" />
+        <div class="button-row">
+          <button id="uploadBtn" class="btn elevated">
+            <span class="btn-title">Upload from gallery</span>
+            <span class="btn-sub">Sharper images boost accuracy</span>
+          </button>
+          <button id="cameraBtn" class="btn outlined">
+            <span class="btn-title">Take photo</span>
+            <span class="btn-sub">Use your camera for a live snap</span>
+          </button>
+          <button id="searchBtn" class="btn cta">
+            <span class="btn-title">Find matches</span>
+            <span class="btn-sub">Returns your best 5 in seconds</span>
+          </button>
+        </div>
+        <div class="hint">
+          Tip: keep the shoe centered, avoid motion blur, and fill the frame for the best results.
+        </div>
+      </div>
+
+      <div id="preview" class="preview">
+        <div class="placeholder">
+          No photo yet; upload or take one to preview. Tap the preview to zoom.
+        </div>
+      </div>
+    </section>
+
+    <div id="loading" class="hidden loader">Searching for matches...</div>
+
+    <section id="results" class="results"></section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
